@@ -1,6 +1,4 @@
 import { getDictionary } from "@/get-dictionary";
-import { Button, ButtonGroup } from "@heroui/button";
-
 export default async function Page({
   params,
 }: {
@@ -11,9 +9,6 @@ export default async function Page({
   return (
     <div>
       <h1>{dict.products.cart}</h1>
-      <div className="flex justify-center">
-        <Button color="primary">Button</Button>;
-      </div>
     </div>
   );
 }
