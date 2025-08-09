@@ -18,7 +18,14 @@ const eslintConfig = [
       prettier: prettierPlugin,
     },
     rules: {
-      quotes: ["error", "double", { allowTemplateLiterals: true }],
+      quotes: [
+        "error",
+        "double",
+        {
+          allowTemplateLiterals: true,
+          avoidEscape: true,
+        },
+      ],
       "jsx-quotes": ["error", "prefer-double"],
       "prettier/prettier": [
         "error",
