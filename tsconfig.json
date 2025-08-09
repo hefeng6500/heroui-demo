@@ -29,7 +29,9 @@
     ".next/types/**/*.ts",
     "middleware.ts1",
     "src/app/layout.tsx",
-    "tailwind.config.ts"
+    "tailwind.config.js",
+    "next.config.ts",
+    "postcss.config.js"
   ],
   "exclude": ["node_modules"]
 }
