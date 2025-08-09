@@ -28,7 +28,8 @@
     "**/*.tsx",
     ".next/types/**/*.ts",
     "middleware.ts1",
-    "src/app/layout.tsx"
+    "src/app/layout.tsx",
+    "tailwind.config.ts"
   ],
   "exclude": ["node_modules"]
 }

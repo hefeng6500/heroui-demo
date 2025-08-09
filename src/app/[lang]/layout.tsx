@@ -1,4 +1,5 @@
 import { i18n, type Locale } from "@/i18n-config";
+import HeroUIProvider from "@/components/HeroUIProvider";
 
 export async function generateStaticParams() {
   return i18n.locales.map(locale => ({ lang: locale }));
@@ -13,5 +14,6 @@ export default async function LangLayout({
 }>) {
   const { lang } = await params;
 
-  return <div data-lang={lang}>{children}</div>;
+  return <HeroUIProvider>{children}</HeroUIProvider>;
+  // return <div data-lang={lang}>{children}</div>;
 }
