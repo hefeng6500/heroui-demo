@@ -258,7 +258,9 @@ export default function Page() {
                 maxValue={100}
                 minValue={0}
                 value={sliderValue}
-                onChange={(value) => setSliderValue(Array.isArray(value) ? value[0] : value)}
+                onChange={value =>
+                  setSliderValue(Array.isArray(value) ? value[0] : value)
+                }
                 className="max-w-md"
                 color="primary"
               />
@@ -342,7 +344,7 @@ export default function Page() {
                 <TableColumn>角色</TableColumn>
               </TableHeader>
               <TableBody>
-                {tableData.map((user) => (
+                {tableData.map(user => (
                   <TableRow key={user.id}>
                     <TableCell>{user.id}</TableCell>
                     <TableCell>{user.name}</TableCell>
@@ -376,7 +378,11 @@ export default function Page() {
                   <DropdownItem key="new">新建文件</DropdownItem>
                   <DropdownItem key="copy">复制链接</DropdownItem>
                   <DropdownItem key="edit">编辑文件</DropdownItem>
-                  <DropdownItem key="delete" className="text-danger" color="danger">
+                  <DropdownItem
+                    key="delete"
+                    className="text-danger"
+                    color="danger"
+                  >
                     删除文件
                   </DropdownItem>
                 </DropdownMenu>
@@ -423,7 +429,7 @@ export default function Page() {
         {/* 模态框 */}
         <Modal isOpen={isOpen} onOpenChange={onOpenChange}>
           <ModalContent>
-            {(onClose) => (
+            {onClose => (
               <>
                 <ModalHeader className="flex flex-col gap-1">
                   模态框标题

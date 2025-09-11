@@ -16,7 +16,7 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "HeroUI Demo",
-  description: "A Next.js project with HeroUI and internationalization",
+  description: "A Next.js project with HeroUI components",
 };
 
 export default function RootLayout({
